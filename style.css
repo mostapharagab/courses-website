@@ -1,0 +1,163 @@
+body {
+    font-family: "Vazirmatn", "SF Pro Text", -apple-system,
+        BlinkMacSystemFont, Roboto, "Segoe UI", Helvetica, Arial, sans-serif,
+        "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    background: #f8f9fa;
+}
+
+.hero2 {
+    display: none;
+    margin: 0;
+}
+
+.hero {
+    height: 400px;
+    width: 100%;
+    margin: auto;
+    background: url("https://img-c.udemycdn.com/notices/web_carousel_slide/image/42249f9c-7611-4a58-a14c-694e8ecb1d19.png") center top / cover no-repeat;
+}
+
+.btn {
+    background-color: #892de1;
+    color: white;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #6a1bb0;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        background-position: right center;
+        margin: 0;
+    }
+
+    .hero1 {
+        display: none;
+    }
+
+    .hero2 {
+        display: block;
+    }
+
+    .btn {
+        background-color: #892de1;
+        color: white;
+        width: 100%;
+    }
+
+    .hero2 a {
+        padding: 10px 0;
+        font-size: 2.5rem;
+        font-weight: bold;
+    }
+}
+
+.rate {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.fst-card {
+    flex: 1 1 300px;
+    padding: 1rem;
+    border-radius: 1rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+    border: 1px solid #ccc;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s;
+}
+
+.fst-card:hover {
+    transform: translateY(-5px);
+}
+
+.fst-card img {
+    width: 80%;
+    border-radius: 1.5rem;
+    margin: 20px auto 0.5rem auto;
+    display: block;
+}
+
+.fswd {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin: 0 0 1rem 0;
+    margin-left: 10%;
+    text-align: left;
+}
+
+.desc {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 1rem;
+}
+
+.desc>div {
+    flex: 1;
+    background-color: #f0f0f0;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    text-align: center;
+    font-size: 0.95rem;
+}
+
+.desc svg {
+    vertical-align: middle;
+}
+
+.topics {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.ready {
+    margin-bottom: 0px;
+    font-weight: 700;
+    font-size: clamp(2.4rem, 2.13333rem + 0.740741vw, 3.2rem);
+    text-align: center;
+}
+
+.ready-desc {
+    font-weight: 400;
+    color: #555;
+    text-align: center;
+    font-size: 1.3rem;
+}
+
+.container-sec {
+    width: 95%;
+    margin: 50px auto;
+}
+
+/* Footer */
+footer {
+    background: #222;
+    color: #ccc;
+    padding: 40px 0;
+}
+
+footer h5 {
+    color: #fff;
+}
+
+footer a {
+    color: #bbb;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #fff;
+}
